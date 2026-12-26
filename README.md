@@ -21,6 +21,7 @@ Richie can:
 ## Credits:
 
 - [playground tutorial](https://playground.hackclub.com/clubs/setup)
+- [Capybara sprite](https://rainloaf.itch.io/capybara-sprite-sheet)
 
 
 ---
