@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://rleam3n04hs6"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_y32ns"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wtcfe"]
+
+[node name="Node2D" type="Node2D" unique_id=360427189]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=716182396]
+sprite_frames = SubResource("SpriteFrames_y32ns")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1315529792]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=2132179864]
+shape = SubResource("RectangleShape2D_wtcfe")
