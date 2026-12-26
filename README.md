@@ -19,6 +19,12 @@ Richie can:
 - stay idle for a couple seconds.
 - be held and dragged by holding the left mouse button.
 
+## Why was this made? 
+
+This was made by a club leader as an exemplary project for Nova's members to have a clear idea on what we will make!
+Initially to make the playground workshop easier.
+
+
 ## Credits:
 
 - [playground tutorial](https://playground.hackclub.com/clubs/setup)
