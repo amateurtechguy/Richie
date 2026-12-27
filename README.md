@@ -24,7 +24,12 @@ Richie can:
 This was made by a club leader as an exemplary project for Nova's members to have a clear idea on what we will make!
 Initially to make the playground workshop easier.
 
+## AI declaration:
 
+- Debugging
+- Adding comments to code
+
+  
 ## Credits:
 
 - [playground tutorial](https://playground.hackclub.com/clubs/setup)
